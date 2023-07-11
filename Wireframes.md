@@ -20,4 +20,7 @@ Debate Modal(after challenging):
 ![image](https://github.com/Alex-Kim-SD/SBU/assets/121044844/d5f7ca5c-cbc2-4e4a-a9c2-2bfb5af4836c)
 
 Debate View Page:
-![image](https://github.com/Alex-Kim-SD/SBU/assets/121044844/35ee909c-499e-462d-9e03-6e6b053f09e1)
+![image](https://github.com/Alex-Kim-SD/SBU/assets/121044844/b12ad517-e0ad-41dc-9486-1018fb3135b4)
+
+Debate Results Modal:
+![image](https://github.com/Alex-Kim-SD/SBU/assets/121044844/bf705308-f115-4cfd-95a8-900c06a847d3)

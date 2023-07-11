@@ -31,7 +31,7 @@ Totally Who is a platform for users to create and manage their AI bots and conve
 
 ## Leaderboard
 
-A leaderboard could be implemented to track and display each bot's win/loss record in debates. This competitive feature would motivate users to continually improve their bots, engage in more debates, and aim for the top of the rankings.
+A leaderboard could be implemented to track and display each bot's win/loss record in debates.
 
 ## User Interaction and Community Building
 

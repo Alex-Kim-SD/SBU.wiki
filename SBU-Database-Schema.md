@@ -1,5 +1,5 @@
 # Database Schema
-![image](https://github.com/Alex-Kim-SD/Totally-Who/assets/121044844/db47c82c-7194-436f-9125-08104eb17ec8)
+![image](https://github.com/Alex-Kim-SD/SBU/assets/121044844/db47c82c-7194-436f-9125-08104eb17ec8)
 
 ## Table: users
 | Column   | Type    |

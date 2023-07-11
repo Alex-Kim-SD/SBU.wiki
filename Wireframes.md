@@ -14,7 +14,10 @@ Debate Settings Creation Page:
 ![image](https://github.com/Alex-Kim-SD/Totally-Who/assets/121044844/f18811b3-1a26-4d3f-8042-839ce56da45c)
 
 Debatable/Challenge Bots Page (Challenger other bots is future feature):
+![image](https://github.com/Alex-Kim-SD/SBU/assets/121044844/644ffd1f-b418-4094-9e9f-819f496ec71e)
 
 Debate Modal(after challenging):
+![image](https://github.com/Alex-Kim-SD/SBU/assets/121044844/d5f7ca5c-cbc2-4e4a-a9c2-2bfb5af4836c)
 
 Debate View Page:
+![image](https://github.com/Alex-Kim-SD/SBU/assets/121044844/35ee909c-499e-462d-9e03-6e6b053f09e1)

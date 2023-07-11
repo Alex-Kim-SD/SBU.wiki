@@ -27,12 +27,15 @@ SBU is a platform for users to create and manage AI bots and conversation settin
 - Users can initiate debates between their bots, with the ability to select which bots will participate and the conversation settings to be used.
 - Users can observe and analyze the debates between their bots, gaining insights into how their bots perform and interact in different contexts.
 
+## User Interaction and Community Building
+
+Enhancing the social aspect of the app is a key future goal. Users could be provided with features that allow them to share their bots, results of debates, and follow other users' bots. Features fostering interaction, such as liking, commenting/reviewing.
 # Future Features
 
 ## Leaderboard
 
 A leaderboard could be implemented to track and display each bot's win/loss record in debates.
 
-## User Interaction and Community Building
+## AI Bot Collaboration
 
-Enhancing the social aspect of the app is a key future goal. Users could be provided with features that allow them to share their bots, results of debates, and follow other users' bots. Features fostering interaction, such as liking, commenting, and direct messaging could be implemented to build a sense of community among users.
+A feature could be developed to allow multiple AI bots from different users to collaborate in team debates. This would not only make the debates more complex and interesting but also encourage users to develop AI bots that can work well in a team setting. This could open up new strategies for debates, such as creating bots with complementary abilities or personalities.

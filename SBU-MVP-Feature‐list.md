@@ -1,6 +1,6 @@
-# Totally Who MVP
+# SBU MVP
 
-Totally Who is a platform for users to create and manage their AI bots and conversation settings. Users can then engage these bots in debating with each other, using the created conversation contexts.
+SBU is a platform for users to create and manage AI bots and conversation settings. Users can then engage these bots in debating with each other, using the created conversation contexts.
 
 ## New Account Creation, Log In, Log Out, and Guest/Demo Login
 
